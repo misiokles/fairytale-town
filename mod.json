@@ -1,9 +1,14 @@
 {
+	"changelog" : {
+		"1.3" : [
+			"VCMI 1.8 JSON migration: Updated bonus value types: INDEPENDENT_MAX -> AT_LEAST."
+		]
+	},
 	"name" : "Fairytale city",
 	"description" : "New town made by New fairytale Team",
 	"author" : "New fairytale Team, mod : Kuririn, zeryss, Draeganfire, avatar",
 	"contact" : "http://forum.vcmi.eu/index.php",
-	"version" : "1.2",
+	"version" : "1.3",
 	"modType" : "Town",
 	"factions" : [
 		"config/fairytale/town"
