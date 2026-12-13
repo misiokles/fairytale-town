@@ -24,7 +24,9 @@
 		],
 		"terrainViewPatterns" : "grass",
 		"type" : [],
-		"allowedLayers" : [ "surface" ],
+		"allowedLayers" : [
+			"surface"
+		],
 		"grailRumor" : "in the Blooming Lands",
 		"river" : "waterRiver",
 		"rockTerrain" : "rock",

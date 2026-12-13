@@ -1,5 +1,7 @@
 {
 	"fairytale-town:fairytale" : {
-		"nativeTerrain" : [ "bloomingLands" ]
+		"nativeTerrain" : [
+			"bloomingLands"
+		]
 	}
 }

@@ -7,7 +7,9 @@
 		},
 		"name" : "fairytale",
 		"boat" : "boatCastle",
-		"nativeTerrain" : [ "grass" ],
+		"nativeTerrain" : [
+			"grass"
+		],
 		"puzzleMap" : {
 			"prefix" : "fairytale/puzzle-map/PUZ",
 			"pieces" : [
