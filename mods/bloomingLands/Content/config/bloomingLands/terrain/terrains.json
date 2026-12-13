@@ -23,9 +23,9 @@
 			"grass_pines"
 		],
 		"terrainViewPatterns" : "grass",
-		"type" : [
-			"SURFACE"
-		],
+		"type" : [],
+		"allowedLayers" : [ "surface" ],
+		"grailRumor" : "in the Blooming Lands",
 		"river" : "waterRiver",
 		"rockTerrain" : "rock",
 		"horseSound" : "horse02",

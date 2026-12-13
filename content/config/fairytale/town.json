@@ -7,7 +7,7 @@
 		},
 		"name" : "fairytale",
 		"boat" : "boatCastle",
-		"nativeTerrain" : "grass",
+		"nativeTerrain" : [ "grass" ],
 		"puzzleMap" : {
 			"prefix" : "fairytale/puzzle-map/PUZ",
 			"pieces" : [
@@ -505,7 +505,7 @@
 					],
 					"configuration" : {
 						"resetParameters" : {
-							"period" : 7,
+							"days" : 7,
 							"visitors" : true
 						},
 						"visitMode" : "once",
